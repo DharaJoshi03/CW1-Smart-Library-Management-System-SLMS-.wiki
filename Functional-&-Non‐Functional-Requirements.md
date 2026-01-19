@@ -1,3 +1,5 @@
+**Functional and Non-Functional Requirements of SLMS**
+
 Functional Requirements:
 * To be able to add and remove books from the shelves of the library.
 * To be able to search for books on the computers/shelves alphabetically.
