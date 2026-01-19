@@ -1,4 +1,5 @@
 Welcome to the CW1-Smart-Library-Management-System-SLMS- wiki!
+
 Functional Requirements:
 * To be able to add and remove books from the shelves of the library.
 * To be able to search for books on the computers/shelves alphabetically.
