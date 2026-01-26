@@ -7,6 +7,7 @@ Functional Requirements:
 * To be able to check out books in the library.
 * To be able to return books in the library.
 * To be able to order books if there aren't any books available by searching their names online.
+* To be able to digitally organise the books in right category of genre. 
 
 Non-Functional Requirements:
 
