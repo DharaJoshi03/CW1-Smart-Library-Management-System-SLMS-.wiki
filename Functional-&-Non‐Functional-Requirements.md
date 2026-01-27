@@ -11,4 +11,9 @@ Functional Requirements:
 
 Non-Functional Requirements:
 
-The library system needs to be active at all times, available at all times on the web to reply to customers as fast as possible, effective, correct and trustworthy.
+* The library system needs to be active at all times, available at all times on the web to reply to customers as fast as possible, effective, correct and trustworthy.
+* Mean time to repair - if the system fails then the system will recover back-up within an hour or less.
+* The system will provide 100% access reliability.
+* The system will run for 7 days a week and 24 hours a day.
+* The system will refresh on a regular basis and display any latest updates and information you'll need.
+* Any changes that happen need to be verified once a day, e.g. usernames, passwords, databases and passcodes.
