@@ -1,1 +1,1 @@
-This is the class diagram for the smart library system.
+This is the class diagram for the smart library systems.
