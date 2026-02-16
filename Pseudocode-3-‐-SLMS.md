@@ -1,0 +1,11 @@
+CLASS Book
+
+ATTRIBUTE Title
+
+FUNCTION GetTitle
+
+RETURN Title attribute
+
+END FUNCTION
+
+END CLASS
