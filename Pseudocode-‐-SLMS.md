@@ -10,4 +10,15 @@ END FUNCTION
 
 End CLASS
 
+CLASS Book
+
+ATTRIBUTE Page
+
+FUNCTION GetPages
+
+RETURN Page attribute
+
+END FUNCTION
+
+END CLASS
      
