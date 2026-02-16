@@ -1,22 +1,22 @@
-CLASS Book
+CLASS Library system                  
+                                          
+ATTRIBUTE Details
 
-ATTRIBUTE Title
+FUNCTION GetDetails
 
-FUNCTION GetTitle
-
-RETURN Title attribute
+RETURN Details attribute
 
 END FUNCTION
 
 End CLASS
 ***
-CLASS Book
+CLASS User
 
-ATTRIBUTE Page
+ATTRIBUTE User Info
 
-FUNCTION GetPages
+FUNCTION GetUserInfo
 
-RETURN Page attribute
+RETURN User Info attribute
 
 END FUNCTION
 
