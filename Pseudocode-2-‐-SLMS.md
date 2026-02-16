@@ -1,0 +1,23 @@
+CLASS Members
+
+ATTRIBUTE ID 
+
+FUNCTION GetID
+
+RETURN ID attribute
+
+END FUNCTION
+
+END CLASS
+
+CLASS Admin
+
+ATTRIBUTE Name
+
+FUNCTION GetName
+
+RETURN Name attribute
+
+END FUNCTION
+
+END CLASS
