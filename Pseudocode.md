@@ -1,12 +1,13 @@
-CLASS Book
+> CLASS Book
 
-    ATTRIBUTE Title
+>     ATTRIBUTE Title
 
-    FUNCTION GetTitle
+>     FUNCTION GetTitle
 
-	RETURN Title attribute
+> 	RETURN Title attribute
 
-    END FUNCTION
+>     END FUNCTION
 
-End CLASS
+> End CLASS
+
      
