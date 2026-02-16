@@ -9,7 +9,7 @@ RETURN Title attribute
 END FUNCTION
 
 End CLASS
-
+***
 CLASS Book
 
 ATTRIBUTE Page
@@ -20,5 +20,4 @@ RETURN Page attribute
 
 END FUNCTION
 
-END CLASS
-     
+END CLASS    
