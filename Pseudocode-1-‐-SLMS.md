@@ -9,7 +9,7 @@ RETURN Details attribute
 END FUNCTION
 
 End CLASS
-
+***
 CLASS User
 
 ATTRIBUTE User Info
