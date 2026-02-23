@@ -18,4 +18,4 @@ Non-Functional Requirements:
 * The system will refresh on a regular basis and display any latest updates and information you'll need.
 * Any changes that happen need to be verified once a day, e.g. usernames, passwords, databases and passcodes.
 
-Members, Librarians, Admins, System Features and Constraints
+Members, Library Systems, Admin, User, Books
